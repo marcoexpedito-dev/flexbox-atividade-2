@@ -70,3 +70,13 @@ h1 {
     flex-direction: row;
     justify-content: space-evenly;
 }
+
+.container-exercicioB {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.desafio {
+    display: flex;
+    flex-direction: row-reverse;
+}
